@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0b1220">
+  <title>Trading Academy</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-mark">TA</div>
+      <div><div class="eyebrow">ACADEMIA EDUCATIVA</div><h1>Trading Academy</h1></div>
+      <button class="icon-button" id="resetProgress" aria-label="Reiniciar progreso" title="Reiniciar progreso">↻</button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="eyebrow blue">TU RUTA DE APRENDIZAJE</div>
+        <h2>Aprende los mercados<br><span>desde cero.</span></h2>
+        <p>Conceptos claros, lecciones breves y prácticas con ejemplos ficticios.</p>
+        <div class="progress-wrap">
+          <div class="progress-meta"><span>Tu progreso</span><strong id="progressText">0% completado</strong></div>
+          <div class="progress-track"><div id="progressBar"></div></div>
+        </div>
+      </section>
+
+      <section class="stats">
+        <div class="stat-card"><span class="stat-icon">▤</span><strong id="completedCount">0</strong><small>Lecciones terminadas</small></div>
+        <div class="stat-card"><span class="stat-icon">✦</span><strong id="quizCount">0</strong><small>Cuestionarios aprobados</small></div>
+      </section>
+
+      <section class="section-heading"><div><div class="eyebrow">PLAN DE ESTUDIO</div><h2>Tu curso</h2></div><span class="pill">Nivel inicial</span></section>
+      <div id="lessonList" class="lesson-list"></div>
+
+      <section class="note">
+        <strong>Aprendizaje responsable</strong>
+        <p>Este curso es únicamente educativo. No ofrece recomendaciones de inversión ni ejecuta operaciones. Los ejercicios usan situaciones imaginarias y no dinero real.</p>
+      </section>
+    </main>
+    <nav class="bottom-nav">
+      <button class="nav-item active" data-nav="home"><span>⌂</span>Inicio</button>
+      <button class="nav-item" data-nav="course"><span>▤</span>Curso</button>
+      <button class="nav-item" data-nav="progress"><span>◴</span>Progreso</button>
+    </nav>
+  </div>
+  <div id="lessonModal" class="modal hidden" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button id="closeModal" class="close-button" aria-label="Cerrar">×</button>
+      <div class="eyebrow blue" id="modalTag">LECCIÓN 01</div>
+      <h2 id="modalTitle"></h2>
+      <div id="modalBody" class="lesson-content"></div>
+      <div id="quizArea"></div>
+      <div class="modal-actions"><button id="completeLesson" class="primary-button">Marcar como completada</button></div>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
